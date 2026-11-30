@@ -5,11 +5,11 @@ jobs:
     runs-on: ubuntu-latest
     services:
       pushgateway:
-        image: prom/pushgateway
+        image: prom/pushgateway:v1@sha256:7332ee96119c0b927a3e64971189d884718939b6102c3e9e047bc11e83715d6f
         ports:
         - 9091:9091/tcp
       pushgateway-with-path-prefix:
-        image: prom/pushgateway
+        image: prom/pushgateway:v1@sha256:7332ee96119c0b927a3e64971189d884718939b6102c3e9e047bc11e83715d6f
         ports:
           - 19091:9091/tcp
         command: --web.external-url "/path/prefix"
